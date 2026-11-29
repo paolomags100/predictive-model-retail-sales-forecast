@@ -31,12 +31,18 @@ This project aims to:
 ## 📦 2. Retail Dataset 
 Source: https://www.kaggle.com/datasets/noopurbhatt/retail-store-sales-forecasting-dataset
 
+**Data period**  Jan 2022 - Dec 2024
+
 3 datasets
 - sales.csv
 - stores.csv
 - features.csv
 
-Data period: Jan 2022 - Dec 2024
+| Dataset | Description |
+|---|---|
+| **sales** | Contains weekly sales records across multiple retail stores and departments. Each row represents the sales performance of a specific department within a store for a given week. |
+| **stores** | Contains store-level metadata and operational details, providing information about each store in the dataset. |
+| **features** | Contains external and business indicators that may influence retail sales performance, including CPI, unemployment, and temperature. |
 
 ## ⚙️ 3. Methodology 
 
