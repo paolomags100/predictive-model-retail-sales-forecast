@@ -1,5 +1,12 @@
 # 🔮📈 Building a Reliable Retail Sales Forecasting Model 
 
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/24b803cacb1f015e2ada5a0b94edf8d2c608ce36/images/final_model_LR.png)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/WAPE-1.77%25-2E8B57?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Within%20±5%25-96.77%25-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/R²-0.9929-7C3AED?style=for-the-badge" />
+</p>
 
 
 ## 🧠 About this Project 
