@@ -320,7 +320,36 @@ For Linear Regression, the metric for feature importance is the coeffecient. Sin
 ![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/edfb3c786c5811e34f5ebc4a60253d42e8d5bf68/images/feature_importance_individual.png)
 
 ## 10. Champion Model: Residual Analysis
-- Reveal struggles in model
+
+Residual analysis looks at how far the model's predictions deviate from actual sales, showing whether it overpredicted or underpredicted and by how much.
+
+The main metric here is residual percentage, calculated as:
+
+$$
+\text{Residual \%} = \frac{\text{Actual} - \text{Predicted}}{\text{Actual}} \times 100
+$$
+
+For this forecast, the success criteria were set at a residual range of -5% to +5%, with at least 80% of weeks falling within this tolerance to support reliable resource allocation and store planning.
+
+### Key Findings
+
+1. **The model did really well in staying within the acceptable error range:** Out of 31 weeks, 30 (96.8%) fell within the ±5% tolerance. Only one week went beyond this range, with a -5.99% residual during a non-holiday week.
+
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/8d2c9611be5e1b37e5a4c710ad6ef2caf5a46c93/images/residuals.png)
+
+2. **The prediction distribution was also pretty good:** The model recorded 13 underpredictions and 18 overpredictions, showing a slight tendency to overestimate sales. More importantly, 18 weeks (58.1%) had errors within ±2%, while 12 weeks (38.7%) were within ±1%.
+   
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/8d2c9611be5e1b37e5a4c710ad6ef2caf5a46c93/images/residual_overpredict.png)
+
+
+3. **Holiday sales spikes were captured particularly well:** The model did a good job of picking up the recurring sales spikes across the three holiday periods between May 25 and December 21, 2024.
+
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/703312e755e18702e5d0e58cd3df77bdb1a72875/images/residuals_holidays.png)
+
+4. **Where the model still needs work is directional accuracy:** It correctly predicted the direction of weekly sales movements in only 53% of comparisons (16 out of 30). This is probably one of the bigger areas to improve, particularly when it comes to capturing short-term sales fluctuations.
+
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/8d2c9611be5e1b37e5a4c710ad6ef2caf5a46c93/images/residuals_direction.png)
+
 
 ## 11. Business Interpretation and Insights
 - These are the patterns i discovered in the data
