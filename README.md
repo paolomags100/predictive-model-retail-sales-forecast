@@ -1,5 +1,6 @@
-# 🧪 Building a Reliable Retail Sales Forecasting Model 
-*insert model image here*
+# 🔮📈 Building a Reliable Retail Sales Forecasting Model 
+
+
 
 ## 🧠 About this Project 
 This project is all about demonstrating my end-to-end data science process, with a key focus on building a machine learning model that can reliably forecast future retail sales.
@@ -8,19 +9,19 @@ This .readme document will take you through my **journey of decision making in b
 
 Think of this as a walkthrough of not just *what* I built, but also *why* I made certain decisions along the way.
 
-## 🎯 Objectives of this Project
+## 🎯 1. Objectives of this Project
 Retail businesses often deal with challenges when it comes to operationally preparing and predicting consumer demand for seasonal sales throughout the entire year -- affecting their inventory planning, staffing allocation and just the overall mental stress of uncertainty. 
 
 Using a company's historical sales data -- a machine learning model can be built that can help predict their future sales in anticapation of these demands.
 
 This project aims to:
-1. **Predict future sales:** Build a machine learning model that can forecast a retailer's total weekly sales up to 12 weeks (roughly 3 months) ahead.
+1. **Predict future sales:** Build a machine learning model that can forecast a retailer's total weekly sales up to 6 months ahead.
    
 2. **Uncover the key patterns:** Dig into the numbers, uncover interesting sales patterns, and understand what factors might be driving weekly sales.
 
 3. **Find the champion model:** Experiment with different algorithms, compare their predictive performance, and identify which model does the best job of forecasting future sales.
 
-## 2. Retail Dataset 
+## 📦 2. Retail Dataset 
 Source: https://www.kaggle.com/datasets/noopurbhatt/retail-store-sales-forecasting-dataset
 
 3 datasets
@@ -30,14 +31,14 @@ Source: https://www.kaggle.com/datasets/noopurbhatt/retail-store-sales-forecasti
 
 Data period: Jan 2022 - Dec 2024
 
-## 3. Methodology 
+## ⚙️ 3. Methodology 
 
 Before anything, how do I determine if my model's predictive power is even reliable for of this project? 
 ### 💯 The Success Metrics
 
 I wanted to establish what success would look like before getting carried away with model building and chasing better scores. So, I set a few **minimum** performance requirements that the model would need to meet on unseen data (a.k.a. the test set):
 
-(a) **Overall Forecasting Error:** WAPE below 5%, meaning the model's overall prediction errors are relatively small compared to actual sales.
+(a) **Overall Forecasting Error:** Weighted Absolute Percentage Error (WAPE) below 5%, meaning the model's overall prediction errors are relatively small compared to actual sales.
 
 (b) **Prediction Consistency:** At least 80% of weekly predictions should fall within ±5% of actual sales. *No point in having a model that's great at predicting some weeks but misses the mark on most others!*
 
@@ -52,7 +53,7 @@ As for my approach, rather than going directly into data modelling and start jam
 Most of my time spent being operating in the mindset of curiosity with these 2 simple questions *"What are the existing weekly sales patterns I can observe from the data that best explain weekly sales variation through time? And how can I translate these findings as predictive signals for the model to learn from?"*... This meant rounds of **data discovery -> experimentation -> feature rationalization** and back to discovery to repeat the cycle. Because good models are built from finding the right materials, then constantly experimenting!  
 
 
-## 5. Key Findings for Predictive Signals (EDA)
+## 🔍 4. Key Findings for Predictive Signals (EDA)
 
 ### How is weekly sales data shaped?
 
@@ -131,7 +132,7 @@ The Pearson correlation matrix below shows very weak correlations between weekly
 ![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/84469fd21194c70b25b41cff875bb510c2f6095d/images/pearson_correlation_scatter.png)
 
 
-## 6. Key Feature Candidates
+## 🧩 5. Key Feature Candidates
 Gathering all my insights, I produced 20 total different features and I've decided to group my predictive signals(features) candidates into these 5 different groupings based on purpose:
 
 Ultimately, these were the final features used on the model after several experimentations. 
@@ -148,7 +149,7 @@ Later, in the ***Model Experimentation & Results*** section, I'll revisit some o
 | **Holiday Indicators** | `is_holiday`, `holiday_name` *(one-hot encoded)* |
 | **Others** | `temperature` |
 
-## 7. Model Train-Test Split for Forecasting
+## 📅 6. Model Train-Test Split
 
 I first ensured that the dataset was aggregated into total weekly sales, dropping `store_id` and `department` since the objective was to forecast overall sales rather than individual store or department performance.
 
@@ -196,7 +197,7 @@ X_train, X_test = X.iloc[:split_index], X.iloc[split_index:]
 y_train, y_test = y.iloc[:split_index], y.iloc[split_index:]
 ```
 
-## 8. Model Experimentation & Results
+## 🧪 7. Model Experimentation & Results
 
 I ran two models to compare actual vs. predicted sales. As mentioned in the first objective, this model should aim to predict future demand for this retail sales company for the next 5-6 months. A good model should be able to capture both direction and volume of future demand on unforeseen data. 
 
@@ -292,7 +293,7 @@ Here are some features I experimented with that ended up reducing predictive per
 - **temp_change_1w** – The actual temperature seemed to provide more useful information than how much it changed from the previous week.
 - **sales_change_1w** – My guess is that the raw change in sales wasn't as useful on its own, but combining momentum with seasonal features helped capture the pattern better.
 
-## 9. Champion Model: Feature Importance
+## 🏆🧠 8. Champion Model: Feature Importance
 
 Feature Importance is a simple ranking contribution of what the model deemed as the most useful features in predicting its patterns. 
 
@@ -319,7 +320,7 @@ For Linear Regression, the metric for feature importance is the coeffecient. Sin
 
 ![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/edfb3c786c5811e34f5ebc4a60253d42e8d5bf68/images/feature_importance_individual.png)
 
-## 10. Champion Model: Residual Analysis
+## 🏆📉 9. Champion Model: Residual Analysis
 
 Residual analysis looks at how far the model's predictions deviate from actual sales, showing whether it overpredicted or underpredicted and by how much.
 
@@ -351,7 +352,7 @@ For this forecast, the success criteria were set at a residual range of -5% to +
 ![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/8d2c9611be5e1b37e5a4c710ad6ef2caf5a46c93/images/residuals_direction.png)
 
 
-## 11. Business Interpretation and Insights
+## 💼 10. Business Interpretation and Insights
 - These are the patterns i discovered in the data
 - Why these features were important
 - asdasd
