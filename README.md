@@ -298,8 +298,7 @@ Feature Importance is a simple ranking contribution of what the model deemed as 
 
 For Linear Regression, the metric for feature importance is the coeffecient. Since this type of model utilizes coefficients in coming up with an absolute value -- A higher ranking here signifies a bigger coefficient. - 
 
-#### Feature Importance - Groups
-**Key Takeaways:** 
+#### Grouped Features - Key Takeaways
 
 `Seasonality` - came out on top, which was pretty much what I expected. Even if sales peaks shift slightly from year to year, the overall seasonal patterns remain fairly consistent. 
 
@@ -307,7 +306,9 @@ For Linear Regression, the metric for feature importance is the coeffecient. Sin
 
 `Historical` and `Momentum` features also played their part by capturing recent sales behavior and short-term fluctuations.
 
-#### Feature Importance - Individual Parts
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/edfb3c786c5811e34f5ebc4a60253d42e8d5bf68/images/feature_importance_group.png)
+
+#### Individual Features - Key Takeaways
 - `week_cos`: Strongest predictor, capturing annual sales seasonality.
 - `is_holiday`: Highlights the significant impact of holiday periods.
 - `lagged seasonal features`: Previous week's seasonal patterns remain highly predictive.
@@ -315,6 +316,8 @@ For Linear Regression, the metric for feature importance is the coeffecient. Sin
 - `rolling_max_4`: Recent sales peaks provide useful predictive information.
 - `holiday_Black Friday`: Shows a stronger individual holiday effect than other holidays like Christmas.
 - `sales_lag_1`: Previous week's sales provide additional predictive value.
+
+![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/edfb3c786c5811e34f5ebc4a60253d42e8d5bf68/images/feature_importance_individual.png)
 
 ## 10. Champion Model: Residual Analysis
 - Reveal struggles in model
