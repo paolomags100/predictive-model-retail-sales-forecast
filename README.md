@@ -311,11 +311,11 @@ For Linear Regression, the metric for feature importance is the coeffecient. Sin
 #### Individual Features - Key Takeaways
 - `week_cos`: Strongest predictor, capturing annual sales seasonality.
 - `is_holiday`: Highlights the significant impact of holiday periods.
-- `lagged seasonal features`: Previous week's seasonal patterns remain highly predictive.
+- `lag1_week_sin`, `lag1_week_cos`: Previous week's seasonal patterns remain highly predictive.
 - `rolling_std_4`: Recent sales volatility helps explain sales variation.
 - `rolling_max_4`: Recent sales peaks provide useful predictive information.
 - `holiday_Black Friday`: Shows a stronger individual holiday effect than other holidays like Christmas.
-- `sales_lag_1`: Previous week's sales provide additional predictive value.
+- `sales_lag_1-4`: Previous week's sales provide additional predictive value.
 
 ![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/edfb3c786c5811e34f5ebc4a60253d42e8d5bf68/images/feature_importance_individual.png)
 
