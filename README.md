@@ -292,9 +292,29 @@ Here are some features I experimented with that ended up reducing predictive per
 - **temp_change_1w** – The actual temperature seemed to provide more useful information than how much it changed from the previous week.
 - **sales_change_1w** – My guess is that the raw change in sales wasn't as useful on its own, but combining momentum with seasonal features helped capture the pattern better.
 
-
 ## 9. Champion Model: Feature Importance
-- Shows what features the model finds important and less important. Interpretation
+
+Feature Importance is a simple ranking contribution of what the model deemed as the most useful features in predicting its patterns. 
+
+For Linear Regression, the metric for feature importance is the coeffecient. Since this type of model utilizes coefficients in coming up with an absolute value -- A higher ranking here signifies a bigger coefficient. - 
+
+#### Feature Importance - Groups
+**Key Takeaways:** 
+
+`Seasonality` - came out on top, which was pretty much what I expected. Even if sales peaks shift slightly from year to year, the overall seasonal patterns remain fairly consistent. 
+
+`Holiday indicators` came second, showing just how much major shopping periods influence sales. 
+
+`Historical` and `Momentum` features also played their part by capturing recent sales behavior and short-term fluctuations.
+
+#### Feature Importance - Individual Parts
+- `week_cos`: Strongest predictor, capturing annual sales seasonality.
+- `is_holiday`: Highlights the significant impact of holiday periods.
+- `lagged seasonal features`: Previous week's seasonal patterns remain highly predictive.
+- `rolling_std_4`: Recent sales volatility helps explain sales variation.
+- `rolling_max_4`: Recent sales peaks provide useful predictive information.
+- `holiday_Black Friday`: Shows a stronger individual holiday effect than other holidays like Christmas.
+- `sales_lag_1`: Previous week's sales provide additional predictive value.
 
 ## 10. Champion Model: Residual Analysis
 - Reveal struggles in model
