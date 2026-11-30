@@ -1,4 +1,4 @@
-# 🔮📈 Building a Reliable Retail Sales Forecasting Model 
+# 🔮📈 Building a Reliable Retail Sales Forecasting ML Model 
 
 ![image_alt](https://github.com/paolomags100/predictive-model-retail-sales-forecast/blob/24b803cacb1f015e2ada5a0b94edf8d2c608ce36/images/final_model_LR.png)
 
