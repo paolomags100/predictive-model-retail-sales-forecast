@@ -70,7 +70,8 @@ Most of my time spent being operating in the mindset of curiosity with these 2 s
 
 ### How is weekly sales data shaped?
 
-Three (3) patterns can be said based on my findings on the 'shape' of 
+Three (3) patterns can be said based on my findings on the 'shape' of the historical data:
+
 1. Most weeks have similar sales levels, but a few weeks stand out with much higher sales. This suggests that certain periods bring noticeable spikes in customer demand.
 
 2. Weekly sales tend to follow a recurring pattern across the years -- always starting Q1 at baseline, then small decline but stable with small fluctations thorughout Q2-Q3 and rising towards Q4. Suggesting a recurring seasonality
